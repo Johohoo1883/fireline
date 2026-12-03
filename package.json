@@ -1,0 +1,13 @@
+{
+  "name": "fireline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FIRELINE — 火线夺旗：答题决斗 + 干员技能 + 1v1 联机",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
